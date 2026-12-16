@@ -1,0 +1,3 @@
+1 NOTE:  Max data length bin: 85  < max pop len bins: 94; so will accumulate larger pop len bins
+2 Forecast=0 or -1, so rest of forecast file will not be read and can be omitted;
+N warnings: 2

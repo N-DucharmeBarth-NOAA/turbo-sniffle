@@ -1,0 +1,44 @@
+# Created with the help of Google Antigravity
+
+# R session & IDE files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Transient ADMB & Stock Synthesis scratch files
+admodel.cov
+admodel.dep
+admodel.hes
+eigv.rpt
+fmin.log
+variance
+runnumber.ss
+*.bar
+*.b0*
+*.p0*
+*.r0*
+*.cor
+*.eva
+*.log
+*.rep
+*.rpt
+*.std
+*.tmp
+echoinput.sso
+ParmTrace.sso
+CumReport.sso
+Rebuild.sso
+rebuild.sso
+SIS_table.sso
+Forecast-report.sso
+*posterior*.sso
+data_expval.ss
+data_boot_*.ss
+wtatage.ss_new
+console.output.txt
+
+# Diagnostic plot outputs
+model-files/**/plots/
+plotInfoTable_*.csv
+recruit_fit_bias*.txt
